@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Dynatrace Digital Experience Monitoring (DEM)](https://dynatrace.com)**  
-
-  Enterprise DEM suite integrating Real User Monitoring (RUM), 4K session replay, mobile app monitoring, and global synthetic tests directly with backend distributed traces and AI root-cause analysis.
-
-
-
-- **[Catchpoint](https://catchpoint.com)**  
-
-  Internet Performance Monitoring (IPM) and synthetic DEM platform executing active tests from thousands of global backbone, ISP, cloud, and wireless nodes to detect DNS, BGP, CDN, and web slowdowns.
-
-
-
-- **[Cisco ThousandEyes](https://thousandeyes.com)**  
-
-  Network and digital experience intelligence platform providing hop-by-hop internet path visualization, BGP route monitoring, synthetic web transaction checks, and endpoint user experience metrics.
-
-
-
-- **[Datadog Digital Experience Monitoring (DEM)](https://datadoghq.com)**  
-
-  Full-stack cloud DEM platform uniting Real User Monitoring (RUM), session replay, Core Web Vitals, mobile crash reporting, and synthetic browser/API tests correlated with APM traces.
-
-
-
-- **[New Relic DEM (Browser & Synthetics)](https://newrelic.com)**  
-
-  Frontend and synthetic observability solution tracking page load timing, AJAX/Fetch latency, JavaScript exceptions, Core Web Vitals, and globally distributed scripted browser monitors.
-
-
-
-- **[Contentsquare (including Hotjar & Heap)](https://contentsquare.com)**  
-
-  Digital experience analytics platform visualizing customer journeys, zone-based engagement heatmaps, page-speed conversion impact, and technical struggle scores.
-
-
-
-- **[FullStory](https://fullstory.com)**  
-
-  Behavioral data and DEM platform offering pixel-accurate session replay, heatmaps, frustration signal detection (rage clicks, dead clicks, error clicks), and funnel diagnostics.
-
-
-
-- **[Quantum Metric](https://quantummetric.com)**  
-
-  Continuous product design and DEM solution quantifying frontend errors, API latency, and UX friction into real-time business impact with automated session replay.
-
-
-
-- **[Glassbox](https://glassbox.com)**  
-
-  Enterprise digital experience intelligence platform capturing web and native mobile user interactions, struggle patterns, and technical anomalies for financial and retail enterprises.
-
-
-
-- **[Raygun](https://raygun.com)**  
-
-  Developer-centric crash reporting, APM, and Real User Monitoring platform pinpointing slow page loads, frontend JavaScript errors, and individual user session performance metrics.
+| Product | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Dynatrace Digital Experience Monitoring (DEM)](https://dynatrace.com)** | Enterprise DEM suite integrating Real User Monitoring (RUM), 4K session replay, mobile app monitoring, and global synthetic tests directly with backend distributed traces and AI root-cause analysis. | $0.00225/session ($2.25 per 1,000 RUM sessions); $0.0045/session replay; $0.0045/synthetic action | 15-day free trial with full platform access (hosted SaaS or sandbox) |
+| **[Catchpoint](https://catchpoint.com)** | Internet Performance Monitoring (IPM) and synthetic DEM platform executing active tests from thousands of global backbone, ISP, cloud, and wireless nodes to detect DNS, BGP, CDN, and web slowdowns. | ~$25,000/year (baseline enterprise contract) | Guided free trial via sales demo; scoped by test run limits, point allocations, and node restrictions |
+| **[Cisco ThousandEyes](https://thousandeyes.com)** | Network and digital experience intelligence platform providing hop-by-hop internet path visualization, BGP route monitoring, synthetic web transaction checks, and endpoint user experience metrics. | $0.82/unit/month (typically 1,500-unit annual min); Endpoint Experience from $6.00/user/month | 15-day free trial (no credit card); includes 20+ Cloud Agents, Enterprise Agents, and limited test units |
+| **[Datadog Digital Experience Monitoring (DEM)](https://datadoghq.com)** | Full-stack cloud DEM platform uniting Real User Monitoring (RUM), session replay, Core Web Vitals, mobile crash reporting, and synthetic browser/API tests correlated with APM traces. | RUM Measure from $0.15 per 1,000 sessions/month; RUM Investigate from $3.00 per 1,000 sessions/month; Synthetics from $5.00 per 10,000 API runs / $12.00 per 1,000 browser runs | 14-day free trial with full platform access (sandbox ingestion/test run limits) |
+| **[New Relic DEM (Browser & Synthetics)](https://newrelic.com)** | Frontend and synthetic observability solution tracking page load timing, AJAX/Fetch latency, JavaScript exceptions, Core Web Vitals, and globally distributed scripted browser monitors. | Standard Edition from $10/month (first full user, $99/month additional); $0.40/GB data ingest beyond 100 GB | Free forever tier: 100 GB/month data ingest, 1 full platform user, unlimited basic users, 500 synthetic checks/month, 8-day retention |
+| **[Contentsquare (including Hotjar & Heap)](https://contentsquare.com)** | Digital experience analytics platform visualizing customer journeys, zone-based engagement heatmaps, page-speed conversion impact, and technical struggle scores. | Growth Plan from $39/month (annual) or $49/month (monthly) | Free forever tier: up to 200,000 monthly sessions and 10,000 session replay captures/month |
+| **[FullStory](https://fullstory.com)** | Behavioral data and DEM platform offering pixel-accurate session replay, heatmaps, frustration signal detection (rage clicks, dead clicks, error clicks), and funnel diagnostics. | Custom annual quote (Business, Advanced, Enterprise tiers) | Free forever tier (FullstoryFree): 30,000 sessions/month, 10 user seats, 12-month retention, 5,000 server-side events/month |
+| **[Quantum Metric](https://quantummetric.com)** | Continuous product design and DEM solution quantifying frontend errors, API latency, and UX friction into real-time business impact with automated session replay. | ~$25,000/year (modular entry packages) | No self-serve free tier or trial; personalized demo and sales-led POC available |
+| **[Glassbox](https://glassbox.com)** | Enterprise digital experience intelligence platform capturing web and native mobile user interactions, struggle patterns, and technical anomalies for financial and retail enterprises. | ~$200,000+/year (median enterprise contract) | No self-serve free tier; personalized demo and sales-led POC available upon qualification |
+| **[Raygun](https://raygun.com)** | Developer-centric crash reporting, APM, and Real User Monitoring platform pinpointing slow page loads, frontend JavaScript errors, and individual user session performance metrics. | $40/feature/month (modular RUM, Crash Reporting, APM) | 14-day free trial (no credit card) with unlimited monitoring capabilities |
 
 
 
