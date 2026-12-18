@@ -60,73 +60,73 @@ The global **Digital Experience Monitoring (DEM)** market is estimated at **$4.1
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Playwright](https://github.com/microsoft/playwright)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/playwright?style=social&color=white)](https://github.com/microsoft/playwright/stargazers)  
+- **[Playwright](https://github.com/microsoft/playwright)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/playwright?style=social&color=white)](https://github.com/microsoft/playwright/stargazers)  
   Modern open-source cross-browser automation framework widely used to build synthetic user-journey checks, multi-step transaction monitors, and visual regression assertions.
 
-- **[Puppeteer](https://github.com/puppeteer/puppeteer)** [![GitHub stars](https://img.shields.io/github/stars/puppeteer/puppeteer?style=social&color=white)](https://github.com/puppeteer/puppeteer/stargazers)  
+- **[Puppeteer](https://github.com/puppeteer/puppeteer)** [![GitHub_Stars](https://img.shields.io/github/stars/puppeteer/puppeteer?style=social&color=white)](https://github.com/puppeteer/puppeteer/stargazers)  
   Headless Chrome/Firefox automation library by Google, widely used for synthetic browser monitoring, Core Web Vitals checks, and automated UI testing.
 
-- **[Uptime Kuma](https://github.com/louislam/uptime-kuma)** [![GitHub stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=social&color=white)](https://github.com/louislam/uptime-kuma/stargazers)  
+- **[Uptime Kuma](https://github.com/louislam/uptime-kuma)** [![GitHub_Stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=social&color=white)](https://github.com/louislam/uptime-kuma/stargazers)  
   Popular self-hosted open-source monitoring tool supporting HTTP(s), TCP, Ping, DNS, Docker container checks, keyword assertions, and 90+ notification integrations.
 
-- **[Sentry](https://github.com/getsentry/sentry)** [![GitHub stars](https://img.shields.io/github/stars/getsentry/sentry?style=social&color=white)](https://github.com/getsentry/sentry/stargazers)  
+- **[Sentry](https://github.com/getsentry/sentry)** [![GitHub_Stars](https://img.shields.io/github/stars/getsentry/sentry?style=social&color=white)](https://github.com/getsentry/sentry/stargazers)  
   Open-source developer-first error tracking, performance monitoring (RUM), and session replay platform for web and mobile applications.
 
-- **[PostHog](https://github.com/PostHog/posthog)** [![GitHub stars](https://img.shields.io/github/stars/PostHog/posthog?style=social&color=white)](https://github.com/PostHog/posthog/stargazers)  
+- **[PostHog](https://github.com/PostHog/posthog)** [![GitHub_Stars](https://img.shields.io/github/stars/PostHog/posthog?style=social&color=white)](https://github.com/PostHog/posthog/stargazers)  
   All-in-one open-source product analytics, session replay, feature flags, and web vitals / frontend performance monitoring suite.
 
-- **[Umami](https://github.com/umami-software/umami)** [![GitHub stars](https://img.shields.io/github/stars/umami-software/umami?style=social&color=white)](https://github.com/umami-software/umami/stargazers)  
+- **[Umami](https://github.com/umami-software/umami)** [![GitHub_Stars](https://img.shields.io/github/stars/umami-software/umami?style=social&color=white)](https://github.com/umami-software/umami/stargazers)  
   Simple, fast, privacy-focused open-source web analytics alternative for tracking page views, user journeys, and lightweight frontend telemetry.
 
-- **[SigNoz](https://github.com/SigNoz/signoz)** [![GitHub stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
+- **[SigNoz](https://github.com/SigNoz/signoz)** [![GitHub_Stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
   Open-source OpenTelemetry-native APM and observability platform supporting frontend RUM, distributed tracing, metrics, and logs.
 
-- **[k6 Browser (Grafana k6)](https://github.com/grafana/k6)** [![GitHub stars](https://img.shields.io/github/stars/grafana/k6?style=social&color=white)](https://github.com/grafana/k6/stargazers)  
+- **[k6 Browser (Grafana k6)](https://github.com/grafana/k6)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/k6?style=social&color=white)](https://github.com/grafana/k6/stargazers)  
   Open-source hybrid load and synthetic browser performance testing tool enabling teams to measure real frontend Core Web Vitals under simulated load.
 
-- **[Google Lighthouse](https://github.com/GoogleChrome/lighthouse)** [![GitHub stars](https://img.shields.io/github/stars/GoogleChrome/lighthouse?style=social&color=white)](https://github.com/GoogleChrome/lighthouse/stargazers)  
+- **[Google Lighthouse](https://github.com/GoogleChrome/lighthouse)** [![GitHub_Stars](https://img.shields.io/github/stars/GoogleChrome/lighthouse?style=social&color=white)](https://github.com/GoogleChrome/lighthouse/stargazers)  
   Industry-standard open-source automated auditing tool for measuring frontend performance, accessibility, progressive web app quality, and SEO metrics in CI/CD or scheduled runs.
 
-- **[Plausible Analytics](https://github.com/plausible/analytics)** [![GitHub stars](https://img.shields.io/github/stars/plausible/analytics?style=social&color=white)](https://github.com/plausible/analytics/stargazers)  
+- **[Plausible Analytics](https://github.com/plausible/analytics)** [![GitHub_Stars](https://img.shields.io/github/stars/plausible/analytics?style=social&color=white)](https://github.com/plausible/analytics/stargazers)  
   Lightweight (<1KB script), cookie-free open-source web analytics platform built with Elixir and ClickHouse for privacy-first page performance and funnel tracking.
 
-- **[Matomo](https://github.com/matomo-org/matomo)** [![GitHub stars](https://img.shields.io/github/stars/matomo-org/matomo?style=social&color=white)](https://github.com/matomo-org/matomo/stargazers)  
+- **[Matomo](https://github.com/matomo-org/matomo)** [![GitHub_Stars](https://img.shields.io/github/stars/matomo-org/matomo?style=social&color=white)](https://github.com/matomo-org/matomo/stargazers)  
   Leading self-hosted, privacy-compliant open-source web analytics platform supporting page generation timing, user flow funnels, event tracking, and heatmap/session extensions.
 
-- **[rrweb (Record and Replay the Web)](https://github.com/rrweb-io/rrweb)** [![GitHub stars](https://img.shields.io/github/stars/rrweb-io/rrweb?style=social&color=white)](https://github.com/rrweb-io/rrweb/stargazers)  
+- **[rrweb (Record and Replay the Web)](https://github.com/rrweb-io/rrweb)** [![GitHub_Stars](https://img.shields.io/github/stars/rrweb-io/rrweb?style=social&color=white)](https://github.com/rrweb-io/rrweb/stargazers)  
   Foundational open-source JavaScript library for recording and replaying DOM mutations and user interactions with high fidelity, powering many modern DEM platforms.
 
-- **[OpenReplay](https://github.com/openreplay/openreplay)** [![GitHub stars](https://img.shields.io/github/stars/openreplay/openreplay?style=social&color=white)](https://github.com/openreplay/openreplay/stargazers)  
+- **[OpenReplay](https://github.com/openreplay/openreplay)** [![GitHub_Stars](https://img.shields.io/github/stars/openreplay/openreplay?style=social&color=white)](https://github.com/openreplay/openreplay/stargazers)  
   Flagship self-hosted, open-source session replay and developer debugging suite featuring DOM playback, DevTools network/console inspection, performance telemetry, and strict PII masking.
 
-- **[Gatus](https://github.com/TwiN/gatus)** [![GitHub stars](https://img.shields.io/github/stars/TwiN/gatus?style=social&color=white)](https://github.com/TwiN/gatus/stargazers)  
+- **[Gatus](https://github.com/TwiN/gatus)** [![GitHub_Stars](https://img.shields.io/github/stars/TwiN/gatus?style=social&color=white)](https://github.com/TwiN/gatus/stargazers)  
   Developer-oriented open-source health dashboard and synthetic monitoring service configured via YAML to assert endpoint latency, HTTP status codes, JSON responses, and TLS certificates.
 
-- **[OpenStatus](https://github.com/openstatusHQ/openstatus)** [![GitHub stars](https://img.shields.io/github/stars/openstatusHQ/openstatus?style=social&color=white)](https://github.com/openstatusHQ/openstatus/stargazers)  
+- **[OpenStatus](https://github.com/openstatusHQ/openstatus)** [![GitHub_Stars](https://img.shields.io/github/stars/openstatusHQ/openstatus?style=social&color=white)](https://github.com/openstatusHQ/openstatus/stargazers)  
   Open-source synthetic monitoring platform and status page builder enabling multi-region HTTP latency checks, response assertions, and incident alerting.
 
-- **[Trippy](https://github.com/fujiapple852/trippy)** [![GitHub stars](https://img.shields.io/github/stars/fujiapple852/trippy?style=social&color=white)](https://github.com/fujiapple852/trippy/stargazers)  
+- **[Trippy](https://github.com/fujiapple852/trippy)** [![GitHub_Stars](https://img.shields.io/github/stars/fujiapple852/trippy?style=social&color=white)](https://github.com/fujiapple852/trippy/stargazers)  
   Modern open-source network diagnostic and traceroute tool written in Rust combining ping and traceroute with interactive TUI/JSON output to visualize hop-by-hop packet loss, jitter, and ASN paths.
 
-- **[Countly (Community Edition)](https://github.com/Countly/countly-server)** [![GitHub stars](https://img.shields.io/github/stars/Countly/countly-server?style=social&color=white)](https://github.com/Countly/countly-server/stargazers)  
+- **[Countly (Community Edition)](https://github.com/Countly/countly-server)** [![GitHub_Stars](https://img.shields.io/github/stars/Countly/countly-server?style=social&color=white)](https://github.com/Countly/countly-server/stargazers)  
   Open-source web, mobile, and desktop analytics platform offering mobile crash reporting, user journeys, retention cohorts, and custom performance events.
 
-- **[Sitespeed.io](https://github.com/sitespeedio/sitespeed.io)** [![GitHub stars](https://img.shields.io/github/stars/sitespeedio/sitespeed.io?style=social&color=white)](https://github.com/sitespeedio/sitespeed.io/stargazers)  
+- **[Sitespeed.io](https://github.com/sitespeedio/sitespeed.io)** [![GitHub_Stars](https://img.shields.io/github/stars/sitespeedio/sitespeed.io?style=social&color=white)](https://github.com/sitespeedio/sitespeed.io/stargazers)  
   Comprehensive open-source synthetic web performance testing suite automating real browsers (Chrome, Firefox) to monitor Core Web Vitals, visual speed index, and Lighthouse metrics.
 
-- **[OpenTelemetry JavaScript / Web](https://github.com/open-telemetry/opentelemetry-js)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-js?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-js/stargazers)  
+- **[OpenTelemetry JavaScript / Web](https://github.com/open-telemetry/opentelemetry-js)** [![GitHub_Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-js?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-js/stargazers)  
   Vendor-neutral open-source browser instrumentation packages capturing document load timings, user interactions, XHR/Fetch spans, and W3C Trace Context propagation.
 
-- **[Microsoft Clarity Core SDK (`clarity-js`)](https://github.com/microsoft/clarity)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/clarity?style=social&color=white)](https://github.com/microsoft/clarity/stargazers)  
+- **[Microsoft Clarity Core SDK (`clarity-js`)](https://github.com/microsoft/clarity)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/clarity?style=social&color=white)](https://github.com/microsoft/clarity/stargazers)  
   Open-source client-side behavioral analytics and session recording engine capturing DOM changes, pointer/scroll heatmaps, and rage-click signals with minimal overhead.
 
-- **[Smokeping](https://github.com/oetiker/SmokePing)** [![GitHub stars](https://img.shields.io/github/stars/oetiker/SmokePing?style=social&color=white)](https://github.com/oetiker/SmokePing/stargazers)  
+- **[Smokeping](https://github.com/oetiker/SmokePing)** [![GitHub_Stars](https://img.shields.io/github/stars/oetiker/SmokePing?style=social&color=white)](https://github.com/oetiker/SmokePing/stargazers)  
   Battle-tested open-source network latency and packet-loss monitoring tool visualizing round-trip time (RTT) jitter and multi-hop network degradation across global endpoints.
 
-- **[Boomerang (Akamai / SOASTA)](https://github.com/akamai/boomerang)** [![GitHub stars](https://img.shields.io/github/stars/akamai/boomerang?style=social&color=white)](https://github.com/akamai/boomerang/stargazers)  
+- **[Boomerang (Akamai / SOASTA)](https://github.com/akamai/boomerang)** [![GitHub_Stars](https://img.shields.io/github/stars/akamai/boomerang?style=social&color=white)](https://github.com/akamai/boomerang/stargazers)  
   Pioneering open-source JavaScript library for Real User Monitoring (RUM) measuring perceived page load speed and network timing from end-user browsers.
 
-- **[Grafana Faro](https://github.com/grafana/faro-web-sdk)** [![GitHub stars](https://img.shields.io/github/stars/grafana/faro-web-sdk?style=social&color=white)](https://github.com/grafana/faro-web-sdk/stargazers)  
+- **[Grafana Faro](https://github.com/grafana/faro-web-sdk)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/faro-web-sdk?style=social&color=white)](https://github.com/grafana/faro-web-sdk/stargazers)  
   Open-source frontend observability SDK built by Grafana Labs for collecting Real User Monitoring (RUM) telemetry, Core Web Vitals, console logs, and JS errors into Grafana Loki and Tempo.
 
 ---
